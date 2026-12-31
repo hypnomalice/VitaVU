@@ -1,0 +1,7 @@
+build/
+build-host/
+build-vita/
+build_*/
+.DS_Store
+__pycache__/
+*.pyc
